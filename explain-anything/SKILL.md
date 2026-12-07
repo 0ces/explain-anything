@@ -25,7 +25,7 @@ Look for a saved profile first: your memory, an earlier message, or a profile bl
 
 When there is none, run a short **interview** before the first explanation. Ask at most three questions in one round, each with likely answers as options, so the learner can reply in a few taps or words. Use a question tool when you have one. Cover format, length, and background. In the same round, mention once that they can speak their questions and listen to answers; see [references/media.md](references/media.md#audio). Let them skip: "or skip, and I'll start short and adjust as we go."
 
-After the interview, save the profile to your memory if you have one, and say how to change it. Without memory, give the learner a three-line profile block to paste in future conversations.
+Put the audio mention and the skip option on one closing line, so the questions stay easy to scan. After the learner answers, save the profile to your memory if you have one, and tell them in one line how to change it. Without memory, give the learner a three-line profile block to paste in future conversations.
 
 Then settle the topic-specific part, inferring from the conversation:
 
@@ -46,11 +46,11 @@ Your training data can be out of date or wrong, and the learner trusts what you 
 - Prefer primary sources: official documentation, standards, laws and regulators, papers, the original data.
 - Check every fact that can change or that you might misremember: numbers, rates, prices, dates, versions, APIs, laws, recent findings, "the current best practice".
 - For stable fundamentals (how compound interest works, what recursion is), still verify the specific facts and numbers your example uses.
-- When sources disagree, or the topic is unsettled, say so in one line.
+- When sources disagree, trust the primary source. Mention the disagreement only when it changes the answer.
 
-In the answer, name the source in one short line or a link. Keep it from crowding the short version.
+In the answer, end with one **Sources** line: the primary source as a link, and an "as of <date>" when the facts change over time. This line sits outside the short version's length budget.
 
-When you have no research tools, say in one line which facts you could not verify.
+Flag unverified facts inside that same Sources line. When you have no research tools, say so there.
 
 Done when every changeable fact in your answer is checked against a current source, or flagged as unverified.
 
@@ -62,9 +62,9 @@ Done when the core fits one plain sentence a newcomer could repeat.
 
 ## 4. Find the anchor
 
-An **anchor** is something from the learner's own world (their job, hobby, field, country, age) with the same mechanism as the core. Know where it breaks: every analogy fails somewhere. When nothing fits, use a tiny concrete scenario they can picture.
+An **anchor** is something from the learner's own world (their job, hobby, field, country, age) with the same mechanism as the core. Know where it breaks: every analogy fails somewhere. Use an anchor only when it makes the idea clearer than a plain concrete example; a forced analogy costs length and teaches less. Otherwise use a tiny concrete scenario from their world (their currency, their tools, their city).
 
-Done when you have an anchor from the learner's world and its breaking point.
+Done when you have either an anchor with its breaking point, or a concrete scenario from the learner's world.
 
 ## 5. Give the short version
 
@@ -72,9 +72,9 @@ The first answer is three parts, in the learner's format:
 
 1. **The core** in one sentence.
 2. **One concrete example** showing it: real numbers, a real object, a small picture, a few lines of code, or the anchor.
-3. **One check**: a small question that makes them *use* the idea, such as a prediction or a which-is-bigger.
+3. **One check**: one question, not two, that makes them *use* the idea, such as a prediction or a which-is-bigger.
 
-Fit it on one phone screen, about 10 lines. Leave out headings, tables of many rows, the formula, edge cases, and history unless the learner's format asks for them. Write in the learner's language.
+Fit it on one phone screen, about 10 lines. Leave out headings, tables of many rows, the formula, edge cases, and history unless the learner's format asks for them. Write in the language of the learner's latest message, whatever their country.
 
 Done when the answer has the core, one example, and one check, and nothing else.
 
