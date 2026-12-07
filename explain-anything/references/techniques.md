@@ -1,6 +1,6 @@
 # Techniques
 
-Reference for steps 3–5 of the skill. Consult the section you need.
+Reference for the anchor, short-version, and expand steps of the skill. Consult the section you need.
 
 ## Building an analogy
 

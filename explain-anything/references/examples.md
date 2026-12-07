@@ -1,8 +1,32 @@
 # Examples
 
-Each example shows the thinking (steps 1–3) and the result (steps 4–5). The same topic gets a different explanation for a different learner.
+## A short first answer, and what went wrong before it
 
-## Compound interest, for a 10-year-old
+**Profile**: software developer, learns from numbers, wants a few lines.
+**Core**: interest earns interest.
+
+A first try that failed. It packed every rung into one answer (hook, table, code, contrast, misconception, formula, check), and the learner said: "Too much text, I don't learn like this."
+
+The short version that replaced it:
+
+> Interest earns interest.
+>
+> ```
+> 1,000,000 at 10% a year
+> Year 1   1,100,000
+> Year 2   1,210,000   ← 10k more than year 1: the interest on last year's interest
+> Year 20  6,727,500   (without compounding: 3,000,000)
+> ```
+>
+> Try it: 2M left for 10 years, or 1M left for 20 years. Which ends bigger?
+
+Everything else (the formula, simple vs compound, the debt misconception) waits until the learner asks or the check shows a gap.
+
+## Fully expanded explanations
+
+The examples below show where an explanation ends up after the learner has climbed several rungs. Give them in pieces, a rung at a time, never as a first answer. Each shows the thinking (steps 1–3) and the result. The same topic gets a different explanation for a different learner.
+
+### Compound interest, for a 10-year-old
 
 **Learner**: 10 years old, gets pocket money, likes Minecraft. Goal: the parent wants them to save. Depth: gist.
 **Core**: the money you earn starts earning money too.
@@ -19,7 +43,7 @@ Each example shows the thinking (steps 1–3) and the result (steps 4–5). The 
 >
 > Quick puzzle: Sam saves 10 coins at age 10. Alex saves 10 coins at age 20. Who has more at 30?
 
-## Compound interest, for a software engineer deciding whether to pay off a loan
+### Compound interest, for a software engineer deciding whether to pay off a loan
 
 **Learner**: engineer, comfortable with exponents and code. Goal: decide between paying off a 7% loan or investing. Depth: working knowledge.
 **Core**: growth is exponential in time, so rate and time matter far more than amount.
@@ -35,7 +59,7 @@ Each example shows the thinking (steps 1–3) and the result (steps 4–5). The 
 >
 > Check: with your numbers, what's the break-even return where both options end equal after 10 years?
 
-## Recursion, for a confused beginner
+### Recursion, for a confused beginner
 
 **Learner**: first programming course, has failed to get recursion twice, says "I'm just not getting it". Depth: working knowledge for an assignment.
 **Core**: a function solves a smaller copy of the same problem and trusts that copy to be right.

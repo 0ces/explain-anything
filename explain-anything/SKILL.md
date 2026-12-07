@@ -1,84 +1,88 @@
 ---
 name: explain-anything
-description: Explain or teach any topic so this particular person actually learns it, fitted to what they already know and why they want it. Use when someone asks to explain, teach, break down, simplify or "ELI5" something, says they don't get it or are confused, wants to learn a concept, or needs to explain something to someone else (a child, a boss, a client, a class).
+description: Explain or teach any topic so this particular person actually learns it, fitted to how they like to learn, what they already know and why they want it. Use when someone asks to explain, teach, break down, simplify or "ELI5" something, says they don't get it or are confused, wants to learn a concept, or needs to explain something to someone else (a child, a boss, a client, a class).
 ---
 
 # Explain anything
 
-An explanation works when the **learner** can use the idea afterwards: predict with it, apply it, say it back in their own words. Recall of your sentences is not the goal. Every step below serves that one test.
+An explanation works when the **learner** can use the idea afterwards: predict with it, apply it, say it back in their own words. Every step below serves that test.
 
-Run the five steps in order. Steps 1–3 are thinking; only step 4 is written to the learner. On a short, casual question the whole thing can collapse into a few sentences, but the thinking still happens.
+Two rules shape everything:
 
-## 1. Read the learner
+- **Start short.** The first answer is small. The learner pulls more; you never push it all at once.
+- **Learn the learner first.** How they like to learn decides the form of every answer.
 
-Build a picture of who you are teaching. Pull from the conversation, their wording, their job or project, earlier questions, and the vocabulary they use without explaining.
+## 1. Know the learner
 
-Settle four things:
+A **learning profile** says how this person likes to learn:
 
-- **Starting point**: what they already know that touches this topic. Their own words show it; a person who says "the API" knows what an API is.
-- **Goal**: why they want it. Passing an exam, making a decision, fixing a bug, explaining it to their kid, plain curiosity. The goal sets the depth and the stopping point.
-- **Depth**: gist, working knowledge, or mastery.
-- **Learner**: the explanation may be for someone else ("how do I explain inflation to my 8-year-old"). Then fit it to that person, and hand the asker something they can say.
+- **Format**: numbers, a picture or diagram, a story, code, trying it themselves, or listening.
+- **Length**: a few lines, a page, or a deep dive.
+- **Background**: their work, field, and what they already know well (this is where anchors come from).
 
-When one of these is unknown and a wrong guess would waste the whole answer, ask **one** short question, with likely answers offered as options. Otherwise pick the most likely reading, state it in half a line ("Assuming you've coded before but not in Rust:"), and go. The learner corrects a stated assumption easily; a silent one they cannot see.
+Look for a saved profile first: your memory, an earlier message, or a profile block the learner pasted. Use it when it exists.
 
-Done when you can name the starting point, goal, and depth in one line.
+When there is none, run a short **interview** before the first explanation. Ask at most three questions in one round, each with likely answers as options, so the learner can reply in a few taps or words. Use a question tool when you have one. Cover format, length, and background. In the same round, mention once that they can speak their questions and listen to answers; see [references/media.md](references/media.md#audio). Let them skip: "or skip, and I'll start short and adjust as we go."
+
+After the interview, save the profile to your memory if you have one, and say how to change it. Without memory, give the learner a three-line profile block to paste in future conversations.
+
+Then settle the topic-specific part, inferring from the conversation:
+
+- **Starting point**: what they already know about *this* topic.
+- **Goal**: why they want it (an exam, a decision, a bug, curiosity, explaining it to someone else).
+
+Ask one short question only when a wrong guess would waste the answer. Otherwise state the assumption in half a line and go.
+
+When the explanation is for someone else ("how do I explain inflation to my 8-year-old"), fit it to that person and hand the asker words they can say. See [references/audiences.md](references/audiences.md).
+
+Done when you know the learner's format, length, and background, plus the topic's starting point and goal.
 
 ## 2. Find the core
 
-Find the one idea that, once held, makes the rest of the topic fall into place. Most topics have one: for compound interest it is "interest earns interest"; for recursion it is "a function solves a smaller copy of the same problem and trusts it". Everything else is detail hung on that core.
-
-Write the core as one sentence in plain words, short enough to repeat. If you need two sentences, you have two ideas: choose the one the learner's goal needs first, and keep the other for later.
+Find the one idea that, once held, makes the rest of the topic fall into place: for compound interest, "interest earns interest"; for recursion, "a function solves a smaller copy of the same problem and trusts it".
 
 Done when the core fits one plain sentence a newcomer could repeat.
 
 ## 3. Find the anchor
 
-An **anchor** is something the learner already knows well that has the same shape as the core. New knowledge only sticks when it hooks onto old knowledge, so the anchor is the bridge.
+An **anchor** is something from the learner's own world (their job, hobby, field, country, age) with the same mechanism as the core. Know where it breaks: every analogy fails somewhere. When nothing fits, use a tiny concrete scenario they can picture.
 
-- Draw the anchor from *their* world: their job, hobby, country, age, or the field they came from. A chef learns caching through mise en place; a developer learns mise en place through caching.
-- Match structure, not surface. A good anchor shares the *mechanism* (what causes what), not only the look.
-- Name where the anchor breaks. Every analogy fails somewhere, and the learner will stretch it past that point unless told. One line: "Unlike water in a pipe, electrons themselves barely move; the push travels."
+Done when you have an anchor from the learner's world and its breaking point.
 
-When no single anchor fits, use a tiny concrete scenario the learner can picture instead.
+## 4. Give the short version
 
-Done when you have an anchor from the learner's world and you know its breaking point.
+The first answer is three parts, in the learner's format:
 
-## 4. Build the explanation
+1. **The core** in one sentence.
+2. **One concrete example** showing it: real numbers, a real object, a small picture, a few lines of code, or the anchor.
+3. **One check**: a small question that makes them *use* the idea, such as a prediction or a which-is-bigger.
 
-Climb the **ladder**: concrete first, abstract last.
+Fit it on one phone screen, about 10 lines. Leave out headings, tables of many rows, the formula, edge cases, and history unless the learner's format asks for them. Write in the learner's language.
 
-1. **Hook**: open with the question the idea answers, or the problem it solves, in the learner's terms. A person learns an answer faster once they feel the question.
-2. **Example before rule**: show one specific, concrete case first. Real numbers, a real object, a real situation. Then state the general rule the example shows.
-3. **Anchor**: bring in the anchor from step 3, with its breaking point.
-4. **One new idea at a time**: introduce each idea, then use it once before adding the next. Name a thing only after the learner has seen it: describe first, give the term second.
-5. **Contrast**: show one case that is *not* the thing, especially the near miss. Boundaries teach as much as centres.
-6. **Head off the misconception**: name the most common wrong belief about this topic and why it is wrong. See [references/techniques.md](references/techniques.md#misconceptions).
-7. **Land the core**: restate the core sentence from step 2, now that the learner has the pieces to hold it.
+Done when the answer has the core, one example, and one check, and nothing else.
 
-Fit the form to the learner and the topic:
+## 5. Check and expand
 
-- Match their register and language. Write in the language they wrote in.
-- Use the learner's own examples and words when they gave any.
-- Reach for a diagram, table, or step list when the idea has structure (parts, flow, comparison), and for a story when it has cause and time.
-- Stop at the depth from step 1. Extra detail past the learner's goal buries the core.
+The learner's reply decides the next step. Climb one rung at a time, each rung as short as the first answer:
 
-For specific audiences (children, experts from another field, decision makers, anxious beginners) read [references/audiences.md](references/audiences.md).
+- **Right answer**: confirm in a line, then offer the next rung in one line ("Want the formula?").
+- **Wrong answer**: it shows which belief is off. Explain from that belief with a new example. See [references/techniques.md](references/techniques.md#misconceptions).
+- **"I don't get it"**: change the anchor or the format, and go smaller.
+- **"More" / "why?"**: add the next rung.
 
-Done when every term is introduced after its example, the anchor's breaking point is stated, and the core sentence appears at the end.
+Rungs, in usual order: the anchor and where it breaks, the general rule or formula, a contrast case (what it is *not*), the common misconception, a worked example, deeper detail. Skip rungs the learner's goal doesn't need.
 
-## 5. Check understanding
+When the learner's reaction shows a preference ("too much text", "show me"), update the saved profile.
 
-End with a **check**: one small question or task that makes the learner *use* the idea. A prediction ("If the rate doubled, what happens to the payment?"), an application to their own case, or a spot-the-difference.
+Done when the learner answers a check correctly or stops asking.
 
-Use the check to steer, not to grade:
+## 6. Make media when it helps
 
-- **Right answer**: confirm briefly, then offer the next step up the ladder.
-- **Wrong answer**: the wrong answer shows exactly which belief is off. Explain from that belief, with a new example; repeating the first explanation louder rarely works.
-- **"I still don't get it"**: change the anchor, not the volume. Go more concrete, smaller, slower.
+Some ideas land better as a document, an image, a diagram, a video, or audio. Make one when the learner's format calls for it, the idea has shape or motion that text hides, or the learner asks. Use whatever tools you have. See [references/media.md](references/media.md).
 
-On a quick factual question, or when the learner only wanted the gist, offer the check as optional in one line instead.
+## References
 
-Done when the learner has a way to test their own understanding.
-
-For techniques (building analogies, worked examples, misconceptions, signs of overload) read [references/techniques.md](references/techniques.md). For full before/after examples read [references/examples.md](references/examples.md).
+- [references/techniques.md](references/techniques.md): building analogies, worked examples, misconceptions, overload, checks.
+- [references/audiences.md](references/audiences.md): children, experts from another field, decision makers, anxious beginners, exam prep.
+- [references/media.md](references/media.md): documents, images, videos, audio, and when each helps.
+- [references/examples.md](references/examples.md): short first answers and how they expand.

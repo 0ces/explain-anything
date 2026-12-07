@@ -2,13 +2,14 @@
 
 An agent skill that teaches Claude (or any agent that reads `SKILL.md` skills) to explain any topic so the person in front of it actually learns it.
 
-Most explanations fail the same way: they are pitched at an imagined average reader, start with definitions, and end with "does that make sense?". This skill makes the agent:
+Most explanations fail the same way: they are pitched at an imagined average reader, dump everything at once, and end with "does that make sense?". This skill makes the agent:
 
-1. **Read the learner**: what they already know, why they want it, how deep to go.
+1. **Know the learner**: a quick interview the first time (numbers, pictures, stories, code, hands-on or audio? a few lines or a deep dive?), saved as a learning profile for next time.
 2. **Find the core**: the one idea that makes the rest fall into place.
 3. **Find the anchor**: something from the learner's own world with the same shape, plus where that analogy breaks.
-4. **Build the explanation**: concrete example before abstract rule, one new idea at a time, contrast cases, and the common misconception headed off.
-5. **Check understanding**: a small question that makes the learner *use* the idea, and adapt from the answer.
+4. **Start short**: the core, one concrete example, one check question. About one phone screen.
+5. **Check and expand**: the learner's answer decides the next rung (formula, contrast, misconception, deeper detail), one small step at a time.
+6. **Make media when it helps**: documents, diagrams, images, videos or audio, using whatever tools the agent has. It also suggests speaking questions (e.g. Whisper) and listening to answers (e.g. ElevenLabs).
 
 The same topic comes out differently for a 10-year-old, a software engineer, and a nervous beginner. See [`explain-anything/references/examples.md`](explain-anything/references/examples.md).
 
@@ -35,11 +36,12 @@ The skill is plain Markdown. Point your agent at `explain-anything/SKILL.md`, or
 
 ```
 explain-anything/
-  SKILL.md                 the five steps
+  SKILL.md                 the six steps
   references/
     techniques.md          analogies, worked examples, misconceptions, overload, checks
     audiences.md           children, experts, decision makers, anxious beginners, exam prep
-    examples.md            full worked examples, same topic for different learners
+    media.md               documents, images, video, audio, and when each helps
+    examples.md            short first answers and how they expand
 ```
 
 ## Contributing
