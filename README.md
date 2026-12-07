@@ -17,7 +17,7 @@ The same topic comes out differently for a 10-year-old, a software engineer, and
 ### Claude Code
 
 ```bash
-git clone https://github.com/<you>/explain-anything.git
+git clone https://github.com/0ces/explain-anything.git
 cp -r explain-anything/explain-anything ~/.claude/skills/
 ```
 
