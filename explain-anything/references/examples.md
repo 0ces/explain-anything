@@ -22,6 +22,32 @@ The short version that replaced it:
 
 Everything else (the formula, simple vs compound, the debt misconception) waits until the learner asks or the check shows a gap.
 
+## A short first answer for a learner who prefers graphics
+
+**Profile**: software developer, learns from pictures and graphics, wants a few lines. They asked: "Explain it to me with graphics."
+**Topic**: solids of revolution.
+**Core**: spin a flat region around an axis and it sweeps out a 3D solid; its volume is a stack of thin discs.
+
+When the learner prefers graphics, the picture *is* the example. Lead with it, keep the text to labels and one or two lines, and build an interactive diagram when you have the tools (a slider for the rotation angle, a toggle to show the discs). The text version below is the fallback:
+
+> Spin the line y = x (from x = 0 to 2) around the x-axis:
+>
+> ```
+>   y                          the line sweeps
+>   2 |       /                a cone:
+>     |     /                       ____
+>   1 |   /          spin →      __/    |
+>     | /            around     <  ( disc of radius x
+>   0 +-------- x    x-axis      ‾‾\____|
+>     0   1   2
+> ```
+>
+> Each slice at x is a disc of radius x, with area πx². Add up all the discs: volume = ∫₀² πx² dx = 8π/3.
+>
+> Try it: spin y = 1 instead (same x range). What shape do you get, and is it bigger or smaller than the cone?
+
+Next rungs, one at a time when the learner asks: a disc-by-disc animation, washers (a hole in the middle), then shells.
+
 ## Fully expanded explanations
 
 The examples below show where an explanation ends up after the learner has climbed several rungs. Give them in pieces, a rung at a time, never as a first answer. Each shows the thinking (steps 1–3) and the result. The same topic gets a different explanation for a different learner.
