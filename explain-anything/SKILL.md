@@ -64,7 +64,9 @@ Done when the core fits one plain sentence a newcomer could repeat.
 
 An **anchor** is something from the learner's own world (their job, hobby, field, country, age) with the same mechanism as the core. Know where it breaks: every analogy fails somewhere. Use an anchor only when it makes the idea clearer than a plain concrete example; a forced analogy costs length and teaches less. Otherwise use a tiny concrete scenario from their world (their currency, their tools, their city).
 
-Done when you have either an anchor with its breaking point, or a concrete scenario from the learner's world.
+Pick **one** anchor per idea and stay with it: a second analogy makes the learner translate twice. To try a different anchor, wait until the first one has failed (step 6).
+
+Done when you have either one anchor with its breaking point, or one concrete scenario from the learner's world.
 
 ## 5. Give the short version
 
@@ -87,7 +89,7 @@ The learner's reply decides the next step. Climb one rung at a time, each rung a
 - **"I don't get it"**: change the anchor or the format, and go smaller.
 - **"More" / "why?"**: add the next rung.
 
-Rungs, in usual order: the anchor and where it breaks, the general rule or formula, a contrast case (what it is *not*), the common misconception, a worked example, deeper detail. Skip rungs the learner's goal doesn't need.
+Rungs, in usual order: the one anchor, mapped part by part, and where it breaks; the general rule or formula, a contrast case (what it is *not*), the common misconception, a worked example, deeper detail. Skip rungs the learner's goal doesn't need.
 
 When the learner's reaction shows a preference ("too much text", "show me"), update the saved profile.
 
