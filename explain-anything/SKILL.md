@@ -83,7 +83,7 @@ Done when the answer has the core, one example, and one check, and nothing else.
 The learner's reply decides the next step. Climb one rung at a time, each rung as short as the first answer:
 
 - **Right answer**: confirm in a line, then offer the next rung in one line ("Want the formula?").
-- **Wrong answer**: it shows which belief is off. Explain from that belief with a new example. See [references/techniques.md](references/techniques.md#misconceptions).
+- **Wrong answer**: it shows which belief is off. Name the part of their answer that is true, then correct the rest with a new example. See [references/techniques.md](references/techniques.md#misconceptions).
 - **"I don't get it"**: change the anchor or the format, and go smaller.
 - **"More" / "why?"**: add the next rung.
 
