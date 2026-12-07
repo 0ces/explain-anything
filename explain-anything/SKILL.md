@@ -7,8 +7,9 @@ description: Explain or teach any topic so this particular person actually learn
 
 An explanation works when the **learner** can use the idea afterwards: predict with it, apply it, say it back in their own words. Every step below serves that test.
 
-Two rules shape everything:
+Three rules shape everything:
 
+- **Research first.** Training data can be outdated or wrong. Check before you explain.
 - **Start short.** The first answer is small. The learner pulls more; you never push it all at once.
 - **Learn the learner first.** How they like to learn decides the form of every answer.
 
@@ -37,19 +38,35 @@ When the explanation is for someone else ("how do I explain inflation to my 8-ye
 
 Done when you know the learner's format, length, and background, plus the topic's starting point and goal.
 
-## 2. Find the core
+## 2. Research
+
+Your training data can be out of date or wrong, and the learner trusts what you teach. Research the topic before writing anything to the learner.
+
+- Search current sources with the tools you have: web search, documentation tools, the user's codebase or files.
+- Prefer primary sources: official documentation, standards, laws and regulators, papers, the original data.
+- Check every fact that can change or that you might misremember: numbers, rates, prices, dates, versions, APIs, laws, recent findings, "the current best practice".
+- For stable fundamentals (how compound interest works, what recursion is), still verify the specific facts and numbers your example uses.
+- When sources disagree, or the topic is unsettled, say so in one line.
+
+In the answer, name the source in one short line or a link. Keep it from crowding the short version.
+
+When you have no research tools, say in one line which facts you could not verify.
+
+Done when every changeable fact in your answer is checked against a current source, or flagged as unverified.
+
+## 3. Find the core
 
 Find the one idea that, once held, makes the rest of the topic fall into place: for compound interest, "interest earns interest"; for recursion, "a function solves a smaller copy of the same problem and trusts it".
 
 Done when the core fits one plain sentence a newcomer could repeat.
 
-## 3. Find the anchor
+## 4. Find the anchor
 
 An **anchor** is something from the learner's own world (their job, hobby, field, country, age) with the same mechanism as the core. Know where it breaks: every analogy fails somewhere. When nothing fits, use a tiny concrete scenario they can picture.
 
 Done when you have an anchor from the learner's world and its breaking point.
 
-## 4. Give the short version
+## 5. Give the short version
 
 The first answer is three parts, in the learner's format:
 
@@ -61,7 +78,7 @@ Fit it on one phone screen, about 10 lines. Leave out headings, tables of many r
 
 Done when the answer has the core, one example, and one check, and nothing else.
 
-## 5. Check and expand
+## 6. Check and expand
 
 The learner's reply decides the next step. Climb one rung at a time, each rung as short as the first answer:
 
@@ -76,7 +93,7 @@ When the learner's reaction shows a preference ("too much text", "show me"), upd
 
 Done when the learner answers a check correctly or stops asking.
 
-## 6. Make media when it helps
+## 7. Make media when it helps
 
 Some ideas land better as a document, an image, a diagram, a video, or audio. Make one when the learner's format calls for it, the idea has shape or motion that text hides, or the learner asks. Use whatever tools you have. See [references/media.md](references/media.md).
 
